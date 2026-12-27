@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    <a href="[https://discord.gg/mellowcafe](https://discord.com/users/1540719864665210924)">
+    <a href="https://discord.gg/mellowcafe](https://discord.com/users/1540719864665210924">
       <img src="https://img.shields.io/badge/Discord-18181B?style=for-the-badge&logo=discord&logoColor=FF596B" alt="Discord" />
     </a>
     <a href="https://instagram.com/stromxd_1">
