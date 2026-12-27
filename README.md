@@ -25,7 +25,6 @@
 
 | Project / Area | Details | Status |
 | :--- | :--- | :--- |
-| ⚡ **Carbon Rebound** | Modular client-side Fabric optimization mod with **26 engines**, HUD Studio & Inspector | ![Live](https://img.shields.io/badge/Modrinth-Live-00AF5C?style=flat-square&logo=modrinth&logoColor=white) |
 | 🌐 **Web & Dashboards** | Full-stack web apps, auth systems, and real-time control panels | ![Active](https://img.shields.io/badge/Status-Active-00E5FF?style=flat-square) |
 | 🤖 **Bots & Automation** | Discord verification, server security, and cloud-backed integrations | ![Active](https://img.shields.io/badge/Status-Active-5865F2?style=flat-square) |
 | 🔌 **Hardware & IoT** | ESP32 smart systems, sensors, and custom telemetry firmware | ![Building](https://img.shields.io/badge/Status-Building-FFCA28?style=flat-square) |
