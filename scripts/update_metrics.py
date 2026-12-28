@@ -35,59 +35,99 @@ LEVEL_COLORS = {
 
 def star_shower_defs(prefix: str) -> str:
     return f'''    <linearGradient id="{prefix}StarW" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
-      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="0.28" stop-color="#E6EEFF" stop-opacity="0.56"/>
+      <stop offset="0.66" stop-color="#A8BFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="{prefix}StarGlowW" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.44"/>
+      <stop offset="0.42" stop-color="#FF99A8" stop-opacity="0.20"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="{prefix}StarR" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFD4DC" stop-opacity="0.86"/>
-      <stop offset="0.35" stop-color="#FF4B63" stop-opacity="0.3"/>
+      <stop offset="0" stop-color="#FFF0F3" stop-opacity="0.96"/>
+      <stop offset="0.30" stop-color="#FF6B80" stop-opacity="0.54"/>
+      <stop offset="0.68" stop-color="#FF2A42" stop-opacity="0.16"/>
       <stop offset="1" stop-color="#FF2A42" stop-opacity="0"/>
-    </linearGradient>'''
+    </linearGradient>
+    <linearGradient id="{prefix}StarGlowR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFD4DC" stop-opacity="0.46"/>
+      <stop offset="0.45" stop-color="#FF2A42" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF2A42" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="{prefix}TrailBlur" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>'''
 
 
 def star_shower_layer(width: int, height: int, prefix: str, seed: int, n_static: int, n_streaks: int, opacity_scale: float = 0.72) -> str:
-    """Slow twinkling pinpoint stars + serene diagonal falling streaks (no constellations)."""
+    """Flowy drifting + shimmering stars and glowing stardust-trail meteors (no constellations)."""
     rng = random.Random(seed)
     parts = []
-    for _ in range(n_static):
+    for i in range(n_static):
         x = rng.uniform(12, width - 12)
         y = rng.uniform(10, height - 10)
-        r = rng.choices([0.75, 1.05, 1.35], weights=[52, 32, 16])[0]
-        color = rng.choices(["#FFFFFF", "#E6EDFF", "#FFD4DC", "#FF4B63"], weights=[68, 16, 10, 6])[0]
-        base_op = round(rng.uniform(0.08, 0.24) * opacity_scale, 2)
-        peak_op = round(min(0.85, base_op + rng.uniform(0.24, 0.44) * opacity_scale), 2)
-        dur = round(rng.uniform(4.6, 8.8), 2)
-        delay = round(rng.uniform(0.0, 6.0), 2)
+        r = rng.choices([0.8, 1.1, 1.45], weights=[48, 32, 20])[0]
+        color = rng.choices(["#FFFFFF", "#E6EDFF", "#FFD4DC", "#FF5268"], weights=[64, 16, 12, 8])[0]
+        dim_op = round(rng.uniform(0.10, 0.24) * opacity_scale, 2)
+        bright_op = round(min(0.95, rng.uniform(0.64, 0.94) * opacity_scale), 2)
+        tw_dur = round(rng.uniform(3.0, 5.5), 2)
+        tw_delay = round(rng.uniform(0.0, 4.5), 2)
+        drift_dx = round(rng.uniform(-6.5, 6.5), 1)
+        drift_dy = round(rng.uniform(-4.0, 4.5), 1)
+        dr_dur = round(rng.uniform(6.8, 11.2), 2)
+        halo = ""
+        if i % 4 == 0:
+            halo_r = round(r * 2.6, 2)
+            halo = (
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{halo_r}" fill="{color}" opacity="{dim_op * 0.25:.2f}">'
+                f'<animate attributeName="opacity" values="{dim_op * 0.18:.2f};{bright_op * 0.40:.2f};{dim_op * 0.18:.2f}" '
+                f'dur="{tw_dur}s" begin="{tw_delay}s" repeatCount="indefinite"/></circle>'
+            )
         parts.append(
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.2f}" fill="{color}" opacity="{base_op}">'
-            f'<animate attributeName="opacity" values="{base_op};{peak_op};{base_op}" '
-            f'dur="{dur}s" begin="{delay}s" repeatCount="indefinite"/></circle>'
+            f'<g><animateTransform attributeName="transform" type="translate" '
+            f'values="0,0;{drift_dx},{drift_dy};0,0" dur="{dr_dur}s" begin="{tw_delay:.2f}s" repeatCount="indefinite"/>'
+            f'{halo}<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.2f}" fill="{color}" opacity="{dim_op}">'
+            f'<animate attributeName="opacity" values="{dim_op};{bright_op};{dim_op}" '
+            f'dur="{tw_dur}s" begin="{tw_delay}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="r" values="{r * 0.88:.2f};{r * 1.18:.2f};{r * 0.88:.2f}" '
+            f'dur="{tw_dur}s" begin="{tw_delay}s" repeatCount="indefinite"/></circle></g>'
         )
     for i in range(n_streaks):
-        sx = rng.uniform(width * 0.28, width * 1.06)
-        sy = rng.uniform(-24, height * 0.28)
-        dx = rng.uniform(220, 380)
+        sx = rng.uniform(width * 0.30, width * 1.08)
+        sy = rng.uniform(-24, height * 0.30)
+        dx = rng.uniform(280, 460)
         dy = dx * rng.uniform(0.30, 0.40)
-        tail = rng.uniform(54, 88)
+        tail = rng.uniform(80, 122)
         ang = -round(rng.uniform(18, 22), 1)
-        dur = round(rng.uniform(10.5, 16.0), 2)
-        delay = round(i * (dur / max(n_streaks, 1)) + rng.uniform(0.6, 2.5), 2)
-        gid = f"{prefix}StarR" if i % 3 == 2 else f"{prefix}StarW"
-        hc = "#FFD4DC" if i % 3 == 2 else "#FFFFFF"
-        peak = round(min(0.82, 0.62 * opacity_scale), 2)
+        dur = round(rng.uniform(6.6, 10.2), 2)
+        delay = round(i * (dur / max(n_streaks, 1)) + rng.uniform(0.3, 1.8), 2)
+        is_red = (i % 3 == 2)
+        gid = f"{prefix}StarR" if is_red else f"{prefix}StarW"
+        ggid = f"{prefix}StarGlowR" if is_red else f"{prefix}StarGlowW"
+        hc = "#FFE8EC" if is_red else "#FFFFFF"
+        dc = "#FF99A8" if is_red else "#DCE6FF"
+        peak = round(min(0.92, 0.78 * opacity_scale), 2)
+        dust = "".join(
+            f'<circle cx="{ox}" cy="{oy}" r="{dr}" fill="{dc}" opacity="0">'
+            f'<animate attributeName="opacity" values="0;{dm:.2f};{dm * 0.25:.2f};{dm * 0.8:.2f};0" '
+            f'dur="{0.9 + k * 0.25:.2f}s" repeatCount="indefinite"/></circle>'
+            for k, (ox, oy, dr, dm) in enumerate([(20, -2, 1.1, 0.88), (46, 2.5, 0.9, 0.65), (72, -1.5, 0.75, 0.45)])
+        )
         parts.append(
-            f'<g opacity="0">'
-            f'<g transform="rotate({ang})">'
-            f'<line x1="0" y1="0" x2="{tail:.1f}" y2="0" stroke="url(#{gid})" stroke-width="1.3" stroke-linecap="round"/>'
-            f'<circle cx="0" cy="0" r="1.25" fill="{hc}"/>'
-            f'</g>'
+            f'<g opacity="0"><g transform="rotate({ang})">'
+            f'<line x1="0" y1="0" x2="{tail * 1.12:.1f}" y2="0" stroke="url(#{ggid})" stroke-width="6" stroke-linecap="round" filter="url(#{prefix}TrailBlur)">'
+            f'<animate attributeName="opacity" values="0.6;1;0.55;0.95;0.6" dur="1.4s" repeatCount="indefinite"/></line>'
+            f'<line x1="0" y1="0" x2="{tail:.1f}" y2="0" stroke="url(#{gid})" stroke-width="1.8" stroke-linecap="round"/>'
+            f'{dust}'
+            f'<circle cx="0" cy="0" r="4.2" fill="{hc}" opacity="0.32" filter="url(#{prefix}TrailBlur)"/>'
+            f'<circle cx="0" cy="0" r="1.75" fill="{hc}"/></g>'
             f'<animateTransform attributeName="transform" type="translate" '
             f'values="{sx:.1f},{sy:.1f};{sx - dx:.1f},{sy + dy:.1f};{sx - dx:.1f},{sy + dy:.1f}" '
-            f'keyTimes="0;0.34;1" dur="{dur}s" begin="{delay}s" repeatCount="indefinite"/>'
-            f'<animate attributeName="opacity" values="0;{peak};{peak * 0.45:.2f};0;0" '
-            f'keyTimes="0;0.08;0.24;0.34;1" dur="{dur}s" begin="{delay}s" repeatCount="indefinite"/>'
-            f'</g>'
+            f'keyTimes="0;0.52;1" dur="{dur}s" begin="{delay}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values="0;{peak};{peak * 0.7:.2f};0;0" '
+            f'keyTimes="0;0.10;0.38;0.52;1" dur="{dur}s" begin="{delay}s" repeatCount="indefinite"/></g>'
         )
     return "\n    ".join(parts)
 
