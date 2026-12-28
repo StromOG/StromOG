@@ -12,19 +12,19 @@
   <rect x="0.75" y="0.75" width="1198.5" height="156.5" rx="13.25" fill="#0D0B0C" stroke="#281418" stroke-width="1.5"/>
   <rect x="32" y="30" width="1136" height="14" rx="7" fill="#171315"/>
   <g clip-path="url(#lBarClip)">
-    <rect x="32.00" y="30" width="402.94" height="14" fill="#FF2A42"/>
-    <rect x="434.94" y="30" width="249.77" height="14" fill="#E00A1B"/>
-    <rect x="684.71" y="30" width="230.96" height="14" fill="#BA0E22"/>
-    <rect x="915.67" y="30" width="113.21" height="14" fill="#941022"/>
-    <rect x="1028.88" y="30" width="90.04" height="14" fill="#711120"/>
-    <rect x="1118.92" y="30" width="16.63" height="14" fill="#54121E"/>
-    <rect x="1135.55" y="30" width="16.33" height="14" fill="#3E141C"/>
-    <rect x="1151.88" y="30" width="16.12" height="14" fill="#2E151A"/>
+    <rect x="32.00" y="30" width="404.08" height="14" fill="#FF2A42"/>
+    <rect x="436.08" y="30" width="249.38" height="14" fill="#E00A1B"/>
+    <rect x="685.46" y="30" width="230.61" height="14" fill="#BA0E22"/>
+    <rect x="916.06" y="30" width="113.03" height="14" fill="#941022"/>
+    <rect x="1029.09" y="30" width="89.90" height="14" fill="#711120"/>
+    <rect x="1118.99" y="30" width="16.60" height="14" fill="#54121E"/>
+    <rect x="1135.60" y="30" width="16.31" height="14" fill="#3E141C"/>
+    <rect x="1151.91" y="30" width="16.09" height="14" fill="#2E151A"/>
     <rect x="32" y="30" width="1136" height="14" fill="url(#lSheen)"/>
   </g>
   <circle cx="38.0" cy="78.0" r="5" fill="#FF2A42"/>
   <text x="52.0" y="82.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">Python</text>
-  <text x="288.0" y="82.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">35.5%</text>
+  <text x="288.0" y="82.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">35.6%</text>
   <circle cx="322.0" cy="78.0" r="5" fill="#E00A1B"/>
   <text x="336.0" y="82.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">C++</text>
   <text x="572.0" y="82.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">22.0%</text>
