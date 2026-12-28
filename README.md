@@ -11,8 +11,7 @@
 
 <!-- 01 About -->
 <img src="./assets/header-01.svg" width="100%" alt="01 About" />
-
-Hey, I'm **StromXD**. I make web apps, Discord bots, game mods, and desktop tools.
+<img src="./assets/about-card.svg" width="100%" alt="Hey, I'm StromXD — I build web apps, Discord bots, game mods, and fast desktop tools across C++, Python, TypeScript, and C#." />
 
 <br />
 
@@ -47,11 +46,7 @@ Hey, I'm **StromXD**. I make web apps, Discord bots, game mods, and desktop tool
 
 <!-- 06 Principles -->
 <img src="./assets/header-06.svg" width="100%" alt="06 Principles" />
-
-- **Keep it simple** — readable code beats clever code.
-- **Keep it fast** — fix what slows things down.
-- **Learn by building** — shipping teaches more than reading.
-- **Share what helps** — open source when it's useful.
+<img src="./assets/principles-card.svg" width="100%" alt="Keep it simple, Keep it fast, Build to learn, Share the work" />
 
 <br />
 <img src="./assets/divider.svg" width="100%" alt="" />
