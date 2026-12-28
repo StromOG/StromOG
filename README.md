@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="StromXD" />
+  <img src="./assets/hero-stromxd.svg" width="100%" alt="Hey! I am StromXD" />
   <br />
   <a href="https://github.com/StromOG"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=FF4B63&center=true&vCenter=true&width=520&height=26&lines=Web+apps%2C+bots+%26+desktop+tools.;C%2B%2B%2C+Python%2C+TypeScript+%26+C%23.;Mostly+building+things+I+find+useful." alt="Tagline" /></a>
   <br />
