@@ -11,7 +11,7 @@
 
 <!-- 01 About -->
 <img src="./assets/header-01.svg" width="100%" alt="01 About" />
-<img src="./assets/about-card.svg" width="100%" alt="Hey, I'm StromXD — I build web apps, Discord bots, game mods, and fast desktop tools across C++, Python, TypeScript, and C#." />
+<img src="./assets/about-card.svg" width="100%" alt="Systems Developer & Open-Source Builder. Building high-performance software, web ecosystems, and modern tooling across C++, Python, TypeScript, and C#." />
 
 <br />
 
