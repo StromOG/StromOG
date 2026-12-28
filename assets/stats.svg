@@ -14,7 +14,7 @@
     <rect x="0" y="0" width="1200" height="5" fill="#330A11"/>
     <rect x="0" y="0" width="1200" height="5" fill="url(#stSweep)"/>
   <g transform="translate(107.0,24) scale(1.08)"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="#FF2A42" stroke-width="1.9" stroke-linejoin="round" fill="none"/></g>
-  <text x="120.0" y="102" text-anchor="middle" fill="#FAF8F8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="48" font-weight="700">200</text>
+  <text x="120.0" y="102" text-anchor="middle" fill="#FAF8F8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="48" font-weight="700">201</text>
   <text x="120.0" y="136" text-anchor="middle" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">Contributions</text>
   <line x1="240.0" y1="30" x2="240.0" y2="142" stroke="#261418" stroke-width="1.2"/>
   <g transform="translate(347.0,24) scale(1.08)"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2V5zm0 11h14" stroke="#FF2A42" stroke-width="1.9" fill="none"/></g>
