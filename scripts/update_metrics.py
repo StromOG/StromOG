@@ -13,6 +13,7 @@ import datetime as dt
 import html
 import json
 import os
+import random
 import re
 import urllib.error
 import urllib.request
@@ -30,6 +31,65 @@ LEVEL_COLORS = {
     3: "#D1162F",
     4: "#FF2A42",
 }
+
+
+def star_shower_defs(prefix: str) -> str:
+    return f'''    <linearGradient id="{prefix}StarW" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="{prefix}StarR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFD4DC" stop-opacity="0.86"/>
+      <stop offset="0.35" stop-color="#FF4B63" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#FF2A42" stop-opacity="0"/>
+    </linearGradient>'''
+
+
+def star_shower_layer(width: int, height: int, prefix: str, seed: int, n_static: int, n_streaks: int, opacity_scale: float = 0.72) -> str:
+    """Slow twinkling pinpoint stars + serene diagonal falling streaks (no constellations)."""
+    rng = random.Random(seed)
+    parts = []
+    for _ in range(n_static):
+        x = rng.uniform(12, width - 12)
+        y = rng.uniform(10, height - 10)
+        r = rng.choices([0.75, 1.05, 1.35], weights=[52, 32, 16])[0]
+        color = rng.choices(["#FFFFFF", "#E6EDFF", "#FFD4DC", "#FF4B63"], weights=[68, 16, 10, 6])[0]
+        base_op = round(rng.uniform(0.08, 0.24) * opacity_scale, 2)
+        peak_op = round(min(0.85, base_op + rng.uniform(0.24, 0.44) * opacity_scale), 2)
+        dur = round(rng.uniform(4.6, 8.8), 2)
+        delay = round(rng.uniform(0.0, 6.0), 2)
+        parts.append(
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.2f}" fill="{color}" opacity="{base_op}">'
+            f'<animate attributeName="opacity" values="{base_op};{peak_op};{base_op}" '
+            f'dur="{dur}s" begin="{delay}s" repeatCount="indefinite"/></circle>'
+        )
+    for i in range(n_streaks):
+        sx = rng.uniform(width * 0.28, width * 1.06)
+        sy = rng.uniform(-24, height * 0.28)
+        dx = rng.uniform(220, 380)
+        dy = dx * rng.uniform(0.30, 0.40)
+        tail = rng.uniform(54, 88)
+        ang = -round(rng.uniform(18, 22), 1)
+        dur = round(rng.uniform(10.5, 16.0), 2)
+        delay = round(i * (dur / max(n_streaks, 1)) + rng.uniform(0.6, 2.5), 2)
+        gid = f"{prefix}StarR" if i % 3 == 2 else f"{prefix}StarW"
+        hc = "#FFD4DC" if i % 3 == 2 else "#FFFFFF"
+        peak = round(min(0.82, 0.62 * opacity_scale), 2)
+        parts.append(
+            f'<g opacity="0">'
+            f'<g transform="rotate({ang})">'
+            f'<line x1="0" y1="0" x2="{tail:.1f}" y2="0" stroke="url(#{gid})" stroke-width="1.3" stroke-linecap="round"/>'
+            f'<circle cx="0" cy="0" r="1.25" fill="{hc}"/>'
+            f'</g>'
+            f'<animateTransform attributeName="transform" type="translate" '
+            f'values="{sx:.1f},{sy:.1f};{sx - dx:.1f},{sy + dy:.1f};{sx - dx:.1f},{sy + dy:.1f}" '
+            f'keyTimes="0;0.34;1" dur="{dur}s" begin="{delay}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values="0;{peak};{peak * 0.45:.2f};0;0" '
+            f'keyTimes="0;0.08;0.24;0.34;1" dur="{dur}s" begin="{delay}s" repeatCount="indefinite"/>'
+            f'</g>'
+        )
+    return "\n    ".join(parts)
 
 
 def http_get(url: str, accept: str = "application/vnd.github+json") -> bytes:
@@ -169,9 +229,11 @@ def render_stats_svg(stats: dict, contrib: dict) -> str:
       <animate attributeName="x2" values="0;1540" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
     <clipPath id="stClip"><rect width="1200" height="170" rx="14"/></clipPath>
+{star_shower_defs("st")}
   </defs>
   <g clip-path="url(#stClip)">
     <rect width="1200" height="170" fill="#0D0B0C"/>
+    {star_shower_layer(1200, 170, "st", seed=41, n_static=30, n_streaks=3, opacity_scale=0.68)}
     <rect x="0" y="0" width="1200" height="5" fill="#330A11"/>
     <rect x="0" y="0" width="1200" height="5" fill="url(#stSweep)"/>
 {chr(10).join(cols_xml)}
@@ -237,15 +299,21 @@ def render_languages_svg(stats: dict) -> str:
       <animate attributeName="x1" values="-220;1240" dur="4.2s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="0;1460" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
+    <clipPath id="lCardClip"><rect width="1200" height="{height}" rx="14"/></clipPath>
     <clipPath id="lBarClip"><rect x="32" y="28" width="1136" height="18" rx="9"/></clipPath>
+{star_shower_defs("lg")}
   </defs>
-  <rect x="0.75" y="0.75" width="1198.5" height="{height - 1.5}" rx="13.25" fill="#0D0B0C" stroke="#281418" stroke-width="1.5"/>
+  <g clip-path="url(#lCardClip)">
+  <rect width="1200" height="{height}" fill="#0D0B0C"/>
+  {star_shower_layer(1200, height, "lg", seed=52, n_static=28, n_streaks=3, opacity_scale=0.62)}
   <rect x="32" y="28" width="1136" height="18" rx="9" fill="#171315"/>
   <g clip-path="url(#lBarClip)">
 {chr(10).join(segs)}
     <rect x="32" y="28" width="1136" height="18" fill="url(#lSheen)"/>
   </g>
 {chr(10).join(legend)}
+  <rect x="0.75" y="0.75" width="1198.5" height="{height - 1.5}" rx="13.25" stroke="#281418" stroke-width="1.5" fill="none"/>
+  </g>
 </svg>'''
 
 
@@ -339,10 +407,12 @@ def render_contributions_svg(contrib: dict) -> str:
     </linearGradient>
     <clipPath id="cCardClip"><rect width="1200" height="{height}" rx="14"/></clipPath>
     <clipPath id="cGridClip"><rect x="{offset_x:.1f}" y="{offset_y:.1f}" width="{grid_w:.1f}" height="{grid_h:.1f}" rx="4"/></clipPath>
+{star_shower_defs("ct")}
   </defs>
 
   <g clip-path="url(#cCardClip)">
     <rect width="1200" height="{height}" fill="#0D0B0C"/>
+    {star_shower_layer(1200, height, "ct", seed=63, n_static=36, n_streaks=4, opacity_scale=0.68)}
 
     <!-- Minimal Header -->
     <circle cx="{offset_x + 7:.1f}" cy="34" r="6" fill="#FF2A42"/>
