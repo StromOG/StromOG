@@ -46,7 +46,11 @@
 
 <!-- 06 Principles -->
 <img src="./assets/header-06.svg" width="100%" alt="06 Principles" />
-<img src="./assets/principles-card.svg" width="100%" alt="Keep it simple, Keep it fast, Build to learn, Share the work" />
+
+### • &nbsp;**Keep it simple** — readable code beats clever code.
+### • &nbsp;**Keep it fast** — fix what slows things down.
+### • &nbsp;**Learn by building** — shipping teaches more than reading.
+### • &nbsp;**Share what helps** — open source when it's useful.
 
 <br />
 <img src="./assets/divider.svg" width="100%" alt="" />
