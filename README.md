@@ -56,4 +56,4 @@
 <img src="./assets/divider.svg" width="100%" alt="" />
 <br />
 
-<img src="./assets/footer.svg" width="100%" alt="StromXD" />
+<img src="./assets/footer-clean.svg" width="100%" alt="StromXD" />
