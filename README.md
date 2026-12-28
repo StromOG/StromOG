@@ -27,43 +27,7 @@ Independent developer building fast, clean software across **web apps, automatio
 
 <!-- 03 Tech Stack -->
 <img src="./assets/header-03.svg" width="100%" alt="03 Tech Stack" />
-
-<div align="center">
-
-![C](https://img.shields.io/badge/C-0D0B0C?style=for-the-badge&logo=c&logoColor=FF2A42)
-![C++](https://img.shields.io/badge/C%2B%2B-0D0B0C?style=for-the-badge&logo=cplusplus&logoColor=FF2A42)
-![C#](https://img.shields.io/badge/C%23-0D0B0C?style=for-the-badge&logo=dotnet&logoColor=FF2A42)
-![Java](https://img.shields.io/badge/Java-0D0B0C?style=for-the-badge&logo=openjdk&logoColor=FF2A42)
-![Python](https://img.shields.io/badge/Python-0D0B0C?style=for-the-badge&logo=python&logoColor=FF2A42)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D0B0C?style=for-the-badge&logo=javascript&logoColor=FF2A42)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D0B0C?style=for-the-badge&logo=typescript&logoColor=FF2A42)
-![HTML5](https://img.shields.io/badge/HTML5-0D0B0C?style=for-the-badge&logo=html5&logoColor=FF2A42)
-![CSS3](https://img.shields.io/badge/CSS3-0D0B0C?style=for-the-badge&logo=css&logoColor=FF2A42)
-
-![React](https://img.shields.io/badge/React-0D0B0C?style=for-the-badge&logo=react&logoColor=FF2A42)
-![Next.js](https://img.shields.io/badge/Next.js-0D0B0C?style=for-the-badge&logo=nextdotjs&logoColor=FF2A42)
-![Node.js](https://img.shields.io/badge/Node.js-0D0B0C?style=for-the-badge&logo=nodedotjs&logoColor=FF2A42)
-![Django](https://img.shields.io/badge/Django-0D0B0C?style=for-the-badge&logo=django&logoColor=FF2A42)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D0B0C?style=for-the-badge&logo=tailwindcss&logoColor=FF2A42)
-![Vite](https://img.shields.io/badge/Vite-0D0B0C?style=for-the-badge&logo=vite&logoColor=FF2A42)
-
-![Fabric](https://img.shields.io/badge/Fabric-0D0B0C?style=for-the-badge&logo=modrinth&logoColor=FF2A42)
-![OpenGL](https://img.shields.io/badge/OpenGL-0D0B0C?style=for-the-badge&logo=opengl&logoColor=FF2A42)
-![Firebase](https://img.shields.io/badge/Firebase-0D0B0C?style=for-the-badge&logo=firebase&logoColor=FF2A42)
-![Supabase](https://img.shields.io/badge/Supabase-0D0B0C?style=for-the-badge&logo=supabase&logoColor=FF2A42)
-![MySQL](https://img.shields.io/badge/MySQL-0D0B0C?style=for-the-badge&logo=mysql&logoColor=FF2A42)
-![SQLite](https://img.shields.io/badge/SQLite-0D0B0C?style=for-the-badge&logo=sqlite&logoColor=FF2A42)
-![Vercel](https://img.shields.io/badge/Vercel-0D0B0C?style=for-the-badge&logo=vercel&logoColor=FF2A42)
-![Netlify](https://img.shields.io/badge/Netlify-0D0B0C?style=for-the-badge&logo=netlify&logoColor=FF2A42)
-
-![ESP32](https://img.shields.io/badge/ESP32-0D0B0C?style=for-the-badge&logo=espressif&logoColor=FF2A42)
-![Arduino](https://img.shields.io/badge/Arduino-0D0B0C?style=for-the-badge&logo=arduino&logoColor=FF2A42)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-0D0B0C?style=for-the-badge&logo=platformio&logoColor=FF2A42)
-![Linux](https://img.shields.io/badge/Linux-0D0B0C?style=for-the-badge&logo=linux&logoColor=FF2A42)
-![Git](https://img.shields.io/badge/Git-0D0B0C?style=for-the-badge&logo=git&logoColor=FF2A42)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D0B0C?style=for-the-badge&logo=githubactions&logoColor=FF2A42)
-
-</div>
+<img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack — Languages, Frameworks & UI, Game Data & Cloud, Hardware & Tooling" />
 
 <br />
 <img src="./assets/divider.svg" width="100%" alt="" />
