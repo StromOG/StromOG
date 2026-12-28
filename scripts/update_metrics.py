@@ -151,15 +151,15 @@ def render_stats_svg(stats: dict, contrib: dict) -> str:
         if i > 0:
             x_div = i * col_w
             cols_xml.append(
-                f'  <line x1="{x_div:.1f}" y1="30" x2="{x_div:.1f}" y2="118" stroke="#261418" stroke-width="1.2"/>'
+                f'  <line x1="{x_div:.1f}" y1="30" x2="{x_div:.1f}" y2="142" stroke="#261418" stroke-width="1.2"/>'
             )
         cols_xml.append(
-            f'''  <g transform="translate({cx - 10:.1f},28) scale(0.84)">{icon}</g>
-  <text x="{cx:.1f}" y="86" text-anchor="middle" fill="#F8F5F5" font-family="{UI_FONT}" font-size="36" font-weight="700">{html.escape(value)}</text>
-  <text x="{cx:.1f}" y="112" text-anchor="middle" fill="#C4BABC" font-family="{UI_FONT}" font-size="13" font-weight="500">{html.escape(label)}</text>'''
+            f'''  <g transform="translate({cx - 13:.1f},24) scale(1.08)">{icon}</g>
+  <text x="{cx:.1f}" y="102" text-anchor="middle" fill="#FAF8F8" font-family="{UI_FONT}" font-size="48" font-weight="700">{html.escape(value)}</text>
+  <text x="{cx:.1f}" y="136" text-anchor="middle" fill="#CFC6C9" font-family="{UI_FONT}" font-size="18.5" font-weight="500">{html.escape(label)}</text>'''
         )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="142" viewBox="0 0 1200 142" fill="none">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" fill="none">
   <defs>
     <linearGradient id="stSweep" x1="-300" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#FF2A42" stop-opacity="0"/>
@@ -168,14 +168,14 @@ def render_stats_svg(stats: dict, contrib: dict) -> str:
       <animate attributeName="x1" values="-300;1240" dur="4.2s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="0;1540" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
-    <clipPath id="stClip"><rect width="1200" height="142" rx="14"/></clipPath>
+    <clipPath id="stClip"><rect width="1200" height="170" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#stClip)">
-    <rect width="1200" height="142" fill="#0D0B0C"/>
-    <rect x="0" y="0" width="1200" height="4" fill="#330A11"/>
-    <rect x="0" y="0" width="1200" height="4" fill="url(#stSweep)"/>
+    <rect width="1200" height="170" fill="#0D0B0C"/>
+    <rect x="0" y="0" width="1200" height="5" fill="#330A11"/>
+    <rect x="0" y="0" width="1200" height="5" fill="url(#stSweep)"/>
 {chr(10).join(cols_xml)}
-    <rect x="0.75" y="0.75" width="1198.5" height="140.5" rx="13.25" stroke="#281418" stroke-width="1.5" fill="none"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="168.5" rx="13.25" stroke="#281418" stroke-width="1.5" fill="none"/>
   </g>
 </svg>'''
 
@@ -206,7 +206,7 @@ def render_languages_svg(stats: dict) -> str:
         if i == len(langs) - 1:
             w = max(6.0, bar_x + bar_w - seg_x)
         segs.append(
-            f'    <rect x="{seg_x:.2f}" y="30" width="{w:.2f}" height="14" fill="{ramp[i % len(ramp)]}"/>'
+            f'    <rect x="{seg_x:.2f}" y="28" width="{w:.2f}" height="18" fill="{ramp[i % len(ramp)]}"/>'
         )
         seg_x += w
 
@@ -218,16 +218,16 @@ def render_languages_svg(stats: dict) -> str:
         col = i % cols
         row = i // cols
         lx = 32.0 + col * col_w
-        ly = 82 + row * 34
+        ly = 88 + row * 40
         color = ramp[i % len(ramp)]
         legend.append(
-            f'''  <circle cx="{lx + 6:.1f}" cy="{ly - 4:.1f}" r="5" fill="{color}"/>
-  <text x="{lx + 20:.1f}" y="{ly:.1f}" fill="#F3EFEF" font-family="{UI_FONT}" font-size="14" font-weight="600">{html.escape(name)}</text>
-  <text x="{lx + col_w - 28:.1f}" y="{ly:.1f}" text-anchor="end" fill="#C4BABC" font-family="{UI_FONT}" font-size="13.5" font-weight="500">{pct:.1f}%</text>'''
+            f'''  <circle cx="{lx + 7:.1f}" cy="{ly - 6:.1f}" r="6.5" fill="{color}"/>
+  <text x="{lx + 24:.1f}" y="{ly:.1f}" fill="#F6F3F3" font-family="{UI_FONT}" font-size="19.5" font-weight="600">{html.escape(name)}</text>
+  <text x="{lx + col_w - 28:.1f}" y="{ly:.1f}" text-anchor="end" fill="#CFC6C9" font-family="{UI_FONT}" font-size="18.5" font-weight="500">{pct:.1f}%</text>'''
         )
 
     rows = (len(langs) + cols - 1) // cols
-    height = 76 + rows * 34 + 14
+    height = 76 + rows * 40 + 20
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{height}" viewBox="0 0 1200 {height}" fill="none">
   <defs>
     <linearGradient id="lSheen" x1="-220" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
@@ -237,13 +237,13 @@ def render_languages_svg(stats: dict) -> str:
       <animate attributeName="x1" values="-220;1240" dur="4.2s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="0;1460" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
-    <clipPath id="lBarClip"><rect x="32" y="30" width="1136" height="14" rx="7"/></clipPath>
+    <clipPath id="lBarClip"><rect x="32" y="28" width="1136" height="18" rx="9"/></clipPath>
   </defs>
   <rect x="0.75" y="0.75" width="1198.5" height="{height - 1.5}" rx="13.25" fill="#0D0B0C" stroke="#281418" stroke-width="1.5"/>
-  <rect x="32" y="30" width="1136" height="14" rx="7" fill="#171315"/>
+  <rect x="32" y="28" width="1136" height="18" rx="9" fill="#171315"/>
   <g clip-path="url(#lBarClip)">
 {chr(10).join(segs)}
-    <rect x="32" y="30" width="1136" height="14" fill="url(#lSheen)"/>
+    <rect x="32" y="28" width="1136" height="18" fill="url(#lSheen)"/>
   </g>
 {chr(10).join(legend)}
 </svg>'''
@@ -258,7 +258,7 @@ def render_contributions_svg(contrib: dict) -> str:
     grid_w = n_weeks * step - gap
     grid_h = 7 * step - gap
     offset_x = (1200.0 - grid_w) / 2.0
-    offset_y = 76.0
+    offset_y = 92.0
 
     # Build clean, accurate month labels positioned at each month's first full week
     month_starts: dict[tuple[int, int], int] = {}
@@ -277,13 +277,12 @@ def render_contributions_svg(contrib: dict) -> str:
     last_x = -999.0
     for (_, month_num), wi in sorted_months:
         mx = offset_x + wi * step
-        # Avoid crowding the very last partial edge or colliding labels
-        if mx - last_x < 46 or mx > offset_x + grid_w - 22:
+        if mx - last_x < 48 or mx > offset_x + grid_w - 28:
             continue
         last_x = mx
         name = dt.date(2000, month_num, 1).strftime("%b")
         month_labels.append(
-            f'  <text x="{mx:.1f}" y="{offset_y - 12:.1f}" fill="#D2C9CC" font-family="{UI_FONT}" font-size="12" font-weight="600">{name}</text>'
+            f'  <text x="{mx:.1f}" y="{offset_y - 14:.1f}" fill="#DBD2D5" font-family="{UI_FONT}" font-size="16" font-weight="600">{name}</text>'
         )
 
     cells_xml = []
@@ -305,18 +304,18 @@ def render_contributions_svg(contrib: dict) -> str:
                 f'  <rect x="{cx:.1f}" y="{cy:.1f}" width="{cell:.0f}" height="{cell:.0f}" rx="4" fill="{color}" stroke="{stroke}" stroke-opacity="{s_op}" stroke-width="0.9">{anim}</rect>'
             )
 
-    # Minimal Legend Top-Right (crisp, aligned)
-    leg_y = 24.0
-    leg_start = offset_x + grid_w - 134.0
+    # Minimal Legend Top-Right (crisp, GitHub-scaled)
+    leg_y = 26.0
+    leg_start = offset_x + grid_w - 148.0
     legend = [
-        f'  <text x="{leg_start - 10:.1f}" y="{leg_y + 11.5:.1f}" text-anchor="end" fill="#CFC6C9" font-family="{UI_FONT}" font-size="12" font-weight="500">Less</text>'
+        f'  <text x="{leg_start - 12:.1f}" y="{leg_y + 13.5:.1f}" text-anchor="end" fill="#D5CCD0" font-family="{UI_FONT}" font-size="16" font-weight="500">Less</text>'
     ]
     for i in range(5):
         legend.append(
-            f'  <rect x="{leg_start + i * 19:.1f}" y="{leg_y:.1f}" width="14" height="14" rx="3.5" fill="{LEVEL_COLORS[i]}" stroke="#2E1B20" stroke-width="0.9"/>'
+            f'  <rect x="{leg_start + i * 20:.1f}" y="{leg_y:.1f}" width="16" height="16" rx="4" fill="{LEVEL_COLORS[i]}" stroke="#2E1B20" stroke-width="0.9"/>'
         )
     legend.append(
-        f'  <text x="{leg_start + 5 * 19 + 7:.1f}" y="{leg_y + 11.5:.1f}" fill="#CFC6C9" font-family="{UI_FONT}" font-size="12" font-weight="500">More</text>'
+        f'  <text x="{leg_start + 5 * 20 + 8:.1f}" y="{leg_y + 13.5:.1f}" fill="#D5CCD0" font-family="{UI_FONT}" font-size="16" font-weight="500">More</text>'
     )
 
     height = int(offset_y + grid_h + 32)
@@ -346,8 +345,8 @@ def render_contributions_svg(contrib: dict) -> str:
     <rect width="1200" height="{height}" fill="#0D0B0C"/>
 
     <!-- Minimal Header -->
-    <circle cx="{offset_x + 6:.1f}" cy="31" r="4.5" fill="#FF2A42"/>
-    <text x="{offset_x + 20:.1f}" y="36" fill="#F8F5F5" font-family="{UI_FONT}" font-size="16" font-weight="700">{contrib['total']:,} <tspan fill="#CFC6C9" font-weight="400">contributions</tspan></text>
+    <circle cx="{offset_x + 7:.1f}" cy="34" r="6" fill="#FF2A42"/>
+    <text x="{offset_x + 24:.1f}" y="42" fill="#FAF8F8" font-family="{UI_FONT}" font-size="25" font-weight="700">{contrib['total']:,} <tspan fill="#D5CCD0" font-weight="400" font-size="22">contributions</tspan></text>
 {chr(10).join(legend)}
 
     <!-- Crisp Month Labels -->
