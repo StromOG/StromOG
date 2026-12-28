@@ -25,7 +25,7 @@
 
     <!-- Minimal Header -->
     <circle cx="38.5" cy="31" r="4.5" fill="#FF2A42"/>
-    <text x="52.5" y="36" fill="#F8F5F5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700">198 <tspan fill="#CFC6C9" font-weight="400">contributions</tspan></text>
+    <text x="52.5" y="36" fill="#F8F5F5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700">199 <tspan fill="#CFC6C9" font-weight="400">contributions</tspan></text>
   <text x="1023.5" y="35.5" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="500">Less</text>
   <rect x="1033.5" y="24.0" width="14" height="14" rx="3.5" fill="#171315" stroke="#2E1B20" stroke-width="0.9"/>
   <rect x="1052.5" y="24.0" width="14" height="14" rx="3.5" fill="#4C0D17" stroke="#2E1B20" stroke-width="0.9"/>
