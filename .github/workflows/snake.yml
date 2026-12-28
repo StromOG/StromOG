@@ -1,0 +1,42 @@
+# Generates crimson-and-obsidian contribution snake SVGs and publishes them
+# to the `output` branch every 12 hours, on push to `main`, or manually.
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build & Publish Snake SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate themed snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-light.svg?color_snake=#E50914&color_dots=#ECE9EA,#F5C2C8,#E87684,#CC1930,#FF2A42
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#FF2A42&color_dots=#171315,#4C0D17,#8F1224,#D1162F,#FF2A42
+
+      - name: Deploy SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: update contribution snake SVGs"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,81 +1,111 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:190D11,75:551923,100:E53950&height=230&section=header&text=STROMXD_&fontSize=76&fontColor=FFFFFF&fontFamily=Georgia&fontAlignY=40&animation=fadeIn&desc=INDEPENDENT%20DEVELOPER%20%20%C2%B7%20%20OPEN-SOURCE%20BUILDER&descSize=14&descColor=E8C5CB&descAlignY=62" alt="STROMXD banner"/><br/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1200&color=FF4655&center=true&vCenter=true&width=550&lines=Always+building.+Always+learning.;Turning+ideas+into+real+projects.;Software+%C2%B7+Systems+%C2%B7+Hardware" alt="Developer tagline"/><br/><br/>
+<div align="center">
 
-<a href="https://github.com/StromOG"><img src="https://img.shields.io/badge/GitHub-0D0B0C?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
-<a href="https://discord.com/users/1540719864665210924"><img src="https://img.shields.io/badge/Discord-0D0B0C?style=for-the-badge&logo=discord&logoColor=FF4655" /></a>
-<a href="https://discord.gg/mellowcafe"><img src="https://img.shields.io/badge/Community-0D0B0C?style=for-the-badge&logo=discord&logoColor=FF4655" /></a>
-<a href="https://instagram.com/stromxd_1"><img src="https://img.shields.io/badge/Instagram-0D0B0C?style=for-the-badge&logo=instagram&logoColor=FF4655" /></a>
-<a href="https://reddit.com/user/StromXD_"><img src="https://img.shields.io/badge/Reddit-0D0B0C?style=for-the-badge&logo=reddit&logoColor=FF4655" /></a>
+  <!-- Animated Vivaldi Calligraphy Hero -->
+  <img src="./assets/hero.svg" width="100%" alt="StromXD" />
 
-<br/><br/>
+  <br />
 
-<img src="https://komarev.com/ghpvc/?username=StromOG&label=PROFILE+VIEWS&color=E53950&style=flat-square" />
-<img src="https://img.shields.io/github/followers/StromOG?label=FOLLOWERS&style=flat-square&color=E53950&labelColor=0D0B0C" />
-<img src="https://img.shields.io/github/stars/StromOG?affiliations=OWNER&label=STARS&style=flat-square&color=E53950&labelColor=0D0B0C" /></div><img width="100%" height="7" src="https://capsule-render.vercel.app/api?type=rect&color=0:E53950,50:8E2435,100:160D11&height=7" alt="crimson divider"/>01 — About Me
+  <!-- Subtle Animated Tagline -->
+  <a href="https://github.com/StromOG"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=FF2A42&center=true&vCenter=true&width=520&lines=Building+with+intent.+Shipping+with+care.;Web+Apps+%C2%B7+Discord+Bots+%C2%B7+Game+Tooling;ESP32+%26+Embedded+Hardware" alt="Tagline" /></a>
 
-Independent developer focused on building useful software, modern tools, and practical hardware projects.
+  <br /><br />
 
-I enjoy exploring different areas of engineering, from application development and automation to game technology and embedded systems.
+  <!-- Social Links -->
+  <a href="https://github.com/StromOG"><img src="https://img.shields.io/badge/GitHub-0D0B0C?style=for-the-badge&logo=github&logoColor=FF2A42" alt="GitHub" /></a>&nbsp;<a href="https://discord.com/users/1540719864665210924"><img src="https://img.shields.io/badge/Discord-0D0B0C?style=for-the-badge&logo=discord&logoColor=FF2A42" alt="Discord" /></a>&nbsp;<a href="https://discord.gg/mellowcafe"><img src="https://img.shields.io/badge/Server-E50914?style=for-the-badge&logo=discord&logoColor=FFFFFF" alt="Server" /></a>&nbsp;<a href="https://instagram.com/stromxd_1"><img src="https://img.shields.io/badge/Instagram-0D0B0C?style=for-the-badge&logo=instagram&logoColor=FF2A42" alt="Instagram" /></a>&nbsp;<a href="https://reddit.com/user/StromXD_"><img src="https://img.shields.io/badge/Reddit-0D0B0C?style=for-the-badge&logo=reddit&logoColor=FF2A42" alt="Reddit" /></a>
 
-<sub>⌁ Build with intent. Ship with care.</sub>
+  <br /><br />
 
-02 — What I Build
-
-<table>
-<tr>
-<td width="50%" valign="top">◈ Web & Products
-
-Full-stack apps, dashboards and modern interfaces.
-
-</td>
-<td width="50%" valign="top">◈ Automation
-
-Discord bots, APIs and connected workflows.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">◈ Systems & Games
-
-Java tooling, game modifications and optimization.
-
-</td>
-<td width="50%" valign="top">◈ Hardware & IoT
-
-ESP32, embedded systems and electronics.
-
-</td>
-</tr>
-</table>03 — Technologies
-
-<div align="center">⌘ Languages
-
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,js,ts,html,css&theme=dark" /><br/>◈ Frameworks & Development
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,django,tailwind,vite&theme=dark" /><br/>◈ Databases & Cloud
-
-<img src="https://skillicons.dev/icons?i=firebase,supabase,mysql,sqlite,vercel,netlify&theme=dark" /><br/>◈ Hardware & Tools
-
-<img src="https://skillicons.dev/icons?i=arduino,git,github,linux,vscode&theme=dark" /></div>04 — GitHub Analytics
-
-<div align="center"><a href="https://github.com/StromOG">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=StromOG&show_icons=true&hide_border=true&bg_color=0D0B0C&title_color=FF4655&icon_color=FF4655&text_color=EAE5E7&ring_color=FF4655&cache_seconds=1800" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/StromOG">
-<img width="49%" src="https://streak-stats.demolab.com?user=StromOG&theme=dark&hide_border=true&background=0D0B0C&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideLabels=EAE5E7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8D8589" alt="GitHub contribution streak"/>
-</a><br/><br/>
-
-<a href="https://github.com/StromOG">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=StromOG&layout=compact&hide_border=true&bg_color=0D0B0C&title_color=FF4655&text_color=EAE5E7&langs_count=8" alt="Most used programming languages"/>
-</a></div>05 — Contribution Trail
-
-<div align="center"><img width="100%" src="https://raw.githubusercontent.com/StromOG/StromOG/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/></div>06 — Principles
-
-<div align="center">◈| Principle
-⚡| Performance without unnecessary complexity
-◇| Clean design and thoughtful engineering
-⌘| Continuous learning through building
-↗| Open-source collaboration and experimentation
-
-</div><img width="100%" height="7" src="https://capsule-render.vercel.app/api?type=rect&color=0:E53950,50:8E2435,100:160D11&height=7" alt="crimson divider"/><div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1500&color=FF4655&center=true&vCenter=true&width=450&lines=Always+building.+Always+learning.;Made+with+curiosity+%26+code." alt="Footer animation"/><br/><sub>© StromOG · Built with passion.</sub>
+  <!-- Live Counters -->
+  <img src="https://komarev.com/ghpvc/?username=StromOG&label=VIEWS&color=E50914&style=flat-square" alt="Views" />&nbsp;<img src="https://img.shields.io/github/followers/StromOG?label=FOLLOWERS&color=E50914&labelColor=0D0B0C&style=flat-square" alt="Followers" />&nbsp;<img src="https://img.shields.io/github/stars/StromOG?affiliations=OWNER&label=STARS&color=E50914&labelColor=0D0B0C&style=flat-square" alt="Stars" />
 
 </div>
+
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
+
+<!-- 01 About -->
+<img src="./assets/header-01.svg" width="100%" alt="01 About" />
+
+Independent developer building fast, clean software across **web apps, automation, game tooling, and embedded hardware**.
+
+<br />
+
+<!-- 02 What I Build -->
+<img src="./assets/header-02.svg" width="100%" alt="02 What I Build" />
+<img src="./assets/what-i-build.svg" width="100%" alt="Web & Products, Automation & APIs, Systems & Games, Hardware & IoT" />
+
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
+
+<!-- 03 Tech Stack -->
+<img src="./assets/header-03.svg" width="100%" alt="03 Tech Stack" />
+
+<div align="center">
+
+![C](https://img.shields.io/badge/C-0D0B0C?style=for-the-badge&logo=c&logoColor=FF2A42)
+![C++](https://img.shields.io/badge/C%2B%2B-0D0B0C?style=for-the-badge&logo=cplusplus&logoColor=FF2A42)
+![C#](https://img.shields.io/badge/C%23-0D0B0C?style=for-the-badge&logo=dotnet&logoColor=FF2A42)
+![Java](https://img.shields.io/badge/Java-0D0B0C?style=for-the-badge&logo=openjdk&logoColor=FF2A42)
+![Python](https://img.shields.io/badge/Python-0D0B0C?style=for-the-badge&logo=python&logoColor=FF2A42)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D0B0C?style=for-the-badge&logo=javascript&logoColor=FF2A42)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D0B0C?style=for-the-badge&logo=typescript&logoColor=FF2A42)
+![HTML5](https://img.shields.io/badge/HTML5-0D0B0C?style=for-the-badge&logo=html5&logoColor=FF2A42)
+![CSS3](https://img.shields.io/badge/CSS3-0D0B0C?style=for-the-badge&logo=css&logoColor=FF2A42)
+
+![React](https://img.shields.io/badge/React-0D0B0C?style=for-the-badge&logo=react&logoColor=FF2A42)
+![Next.js](https://img.shields.io/badge/Next.js-0D0B0C?style=for-the-badge&logo=nextdotjs&logoColor=FF2A42)
+![Node.js](https://img.shields.io/badge/Node.js-0D0B0C?style=for-the-badge&logo=nodedotjs&logoColor=FF2A42)
+![Django](https://img.shields.io/badge/Django-0D0B0C?style=for-the-badge&logo=django&logoColor=FF2A42)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D0B0C?style=for-the-badge&logo=tailwindcss&logoColor=FF2A42)
+![Vite](https://img.shields.io/badge/Vite-0D0B0C?style=for-the-badge&logo=vite&logoColor=FF2A42)
+
+![Fabric](https://img.shields.io/badge/Fabric-0D0B0C?style=for-the-badge&logo=modrinth&logoColor=FF2A42)
+![OpenGL](https://img.shields.io/badge/OpenGL-0D0B0C?style=for-the-badge&logo=opengl&logoColor=FF2A42)
+![Firebase](https://img.shields.io/badge/Firebase-0D0B0C?style=for-the-badge&logo=firebase&logoColor=FF2A42)
+![Supabase](https://img.shields.io/badge/Supabase-0D0B0C?style=for-the-badge&logo=supabase&logoColor=FF2A42)
+![MySQL](https://img.shields.io/badge/MySQL-0D0B0C?style=for-the-badge&logo=mysql&logoColor=FF2A42)
+![SQLite](https://img.shields.io/badge/SQLite-0D0B0C?style=for-the-badge&logo=sqlite&logoColor=FF2A42)
+![Vercel](https://img.shields.io/badge/Vercel-0D0B0C?style=for-the-badge&logo=vercel&logoColor=FF2A42)
+![Netlify](https://img.shields.io/badge/Netlify-0D0B0C?style=for-the-badge&logo=netlify&logoColor=FF2A42)
+
+![ESP32](https://img.shields.io/badge/ESP32-0D0B0C?style=for-the-badge&logo=espressif&logoColor=FF2A42)
+![Arduino](https://img.shields.io/badge/Arduino-0D0B0C?style=for-the-badge&logo=arduino&logoColor=FF2A42)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-0D0B0C?style=for-the-badge&logo=platformio&logoColor=FF2A42)
+![Linux](https://img.shields.io/badge/Linux-0D0B0C?style=for-the-badge&logo=linux&logoColor=FF2A42)
+![Git](https://img.shields.io/badge/Git-0D0B0C?style=for-the-badge&logo=git&logoColor=FF2A42)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D0B0C?style=for-the-badge&logo=githubactions&logoColor=FF2A42)
+
+</div>
+
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
+
+<!-- 04 Analytics -->
+<img src="./assets/header-04.svg" width="100%" alt="04 Analytics" />
+<a href="https://github.com/StromOG"><img src="./assets/stats.svg" width="100%" alt="GitHub statistics" /></a>
+<a href="https://github.com/StromOG"><img src="./assets/languages.svg" width="100%" alt="Top languages" /></a>
+
+<br />
+
+<!-- 05 Contributions -->
+<img src="./assets/header-05.svg" width="100%" alt="05 Contributions" />
+<img src="./assets/contributions.svg" width="100%" alt="Contribution graph" />
+
+<br />
+
+<!-- 06 Principles -->
+<img src="./assets/header-06.svg" width="100%" alt="06 Principles" />
+
+- **Clarity over clutter** — clean interfaces and readable code.
+- **Performance with purpose** — optimize what matters.
+- **Curiosity through building** — learn by shipping.
+- **Open collaboration** — better work is built together.
+
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
+
+<img src="./assets/footer.svg" width="100%" alt="StromXD" />

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="158" viewBox="0 0 1200 158" fill="none">
+  <defs>
+    <linearGradient id="lSheen" x1="-220" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+      <animate attributeName="x1" values="-220;1240" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1460" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="lBarClip"><rect x="32" y="30" width="1136" height="14" rx="7"/></clipPath>
+  </defs>
+  <rect x="0.75" y="0.75" width="1198.5" height="156.5" rx="13.25" fill="#0D0B0C" stroke="#281418" stroke-width="1.5"/>
+  <rect x="32" y="30" width="1136" height="14" rx="7" fill="#171315"/>
+  <g clip-path="url(#lBarClip)">
+    <rect x="32.00" y="30" width="402.94" height="14" fill="#FF2A42"/>
+    <rect x="434.94" y="30" width="249.77" height="14" fill="#E00A1B"/>
+    <rect x="684.71" y="30" width="230.96" height="14" fill="#BA0E22"/>
+    <rect x="915.67" y="30" width="113.21" height="14" fill="#941022"/>
+    <rect x="1028.88" y="30" width="90.04" height="14" fill="#711120"/>
+    <rect x="1118.92" y="30" width="16.63" height="14" fill="#54121E"/>
+    <rect x="1135.55" y="30" width="16.33" height="14" fill="#3E141C"/>
+    <rect x="1151.88" y="30" width="16.12" height="14" fill="#2E151A"/>
+    <rect x="32" y="30" width="1136" height="14" fill="url(#lSheen)"/>
+  </g>
+  <circle cx="38.0" cy="78.0" r="5" fill="#FF2A42"/>
+  <text x="52.0" y="82.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">Python</text>
+  <text x="288.0" y="82.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">35.5%</text>
+  <circle cx="322.0" cy="78.0" r="5" fill="#E00A1B"/>
+  <text x="336.0" y="82.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">C++</text>
+  <text x="572.0" y="82.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">22.0%</text>
+  <circle cx="606.0" cy="78.0" r="5" fill="#BA0E22"/>
+  <text x="620.0" y="82.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">TypeScript</text>
+  <text x="856.0" y="82.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">20.3%</text>
+  <circle cx="890.0" cy="78.0" r="5" fill="#941022"/>
+  <text x="904.0" y="82.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">JavaScript</text>
+  <text x="1140.0" y="82.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">10.0%</text>
+  <circle cx="38.0" cy="112.0" r="5" fill="#711120"/>
+  <text x="52.0" y="116.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">C#</text>
+  <text x="288.0" y="116.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">7.9%</text>
+  <circle cx="322.0" cy="112.0" r="5" fill="#54121E"/>
+  <text x="336.0" y="116.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">PowerShell</text>
+  <text x="572.0" y="116.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">1.5%</text>
+  <circle cx="606.0" cy="112.0" r="5" fill="#3E141C"/>
+  <text x="620.0" y="116.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">CSS</text>
+  <text x="856.0" y="116.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">1.4%</text>
+  <circle cx="890.0" cy="112.0" r="5" fill="#2E151A"/>
+  <text x="904.0" y="116.0" fill="#F3EFEF" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600">HTML</text>
+  <text x="1140.0" y="116.0" text-anchor="end" fill="#C4BABC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="500">1.4%</text>
+</svg>
