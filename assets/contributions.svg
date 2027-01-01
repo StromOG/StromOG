@@ -483,6 +483,7 @@
   <rect x="1150.5" y="135.0" width="17" height="17" rx="4" fill="#4C0D17" stroke="#281C1F" stroke-opacity="0.55" stroke-width="0.9"></rect>
   <rect x="1150.5" y="156.5" width="17" height="17" rx="4" fill="#FF2A42" stroke="#FF2A42" stroke-opacity="0.75" stroke-width="0.9"><animate attributeName="opacity" values="0.8;1;0.8" dur="2.6s" begin="2.71s" repeatCount="indefinite"/></rect>
   <rect x="1150.5" y="178.0" width="17" height="17" rx="4" fill="#FF2A42" stroke="#FF2A42" stroke-opacity="0.75" stroke-width="0.9"><animate attributeName="opacity" values="0.8;1;0.8" dur="2.6s" begin="2.80s" repeatCount="indefinite"/></rect>
+  <rect x="1150.5" y="199.5" width="17" height="17" rx="4" fill="#171315" stroke="#281C1F" stroke-opacity="0.55" stroke-width="0.9"></rect>
 
     <!-- Subtle Animated Crimson Wave -->
     <g clip-path="url(#cGridClip)" pointer-events="none">
