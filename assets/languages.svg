@@ -70,34 +70,34 @@
     <g opacity="0"><g transform="rotate(-21.8)"><line x1="0" y1="0" x2="119.3" y2="0" stroke="url(#lgStarGlowR)" stroke-width="6" stroke-linecap="round" filter="url(#lgTrailBlur)"><animate attributeName="opacity" values="0.6;1;0.55;0.95;0.6" dur="1.4s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="106.5" y2="0" stroke="url(#lgStarR)" stroke-width="1.8" stroke-linecap="round"/><circle cx="20" cy="-2" r="1.1" fill="#FF99A8" opacity="0"><animate attributeName="opacity" values="0;0.88;0.22;0.70;0" dur="0.90s" repeatCount="indefinite"/></circle><circle cx="46" cy="2.5" r="0.9" fill="#FF99A8" opacity="0"><animate attributeName="opacity" values="0;0.65;0.16;0.52;0" dur="1.15s" repeatCount="indefinite"/></circle><circle cx="72" cy="-1.5" r="0.75" fill="#FF99A8" opacity="0"><animate attributeName="opacity" values="0;0.45;0.11;0.36;0" dur="1.40s" repeatCount="indefinite"/></circle><circle cx="0" cy="0" r="4.2" fill="#FFE8EC" opacity="0.32" filter="url(#lgTrailBlur)"/><circle cx="0" cy="0" r="1.75" fill="#FFE8EC"/></g><animateTransform attributeName="transform" type="translate" values="908.9,48.7;583.4,165.1;583.4,165.1" keyTimes="0;0.52;1" dur="9.57s" begin="7.38s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.48;0.34;0;0" keyTimes="0;0.10;0.38;0.52;1" dur="9.57s" begin="7.38s" repeatCount="indefinite"/></g>
   <rect x="32" y="28" width="1136" height="18" rx="9" fill="#171315"/>
   <g clip-path="url(#lBarClip)">
-    <rect x="32.00" y="28" width="404.53" height="18" fill="#FF2A42"/>
-    <rect x="436.53" y="28" width="249.23" height="18" fill="#E00A1B"/>
-    <rect x="685.75" y="28" width="230.46" height="18" fill="#BA0E22"/>
-    <rect x="916.22" y="28" width="112.96" height="18" fill="#941022"/>
-    <rect x="1029.18" y="28" width="89.84" height="18" fill="#711120"/>
-    <rect x="1119.02" y="28" width="16.59" height="18" fill="#54121E"/>
-    <rect x="1135.62" y="28" width="16.30" height="18" fill="#3E141C"/>
-    <rect x="1151.92" y="28" width="16.08" height="18" fill="#2E151A"/>
+    <rect x="32.00" y="28" width="402.59" height="18" fill="#FF2A42"/>
+    <rect x="434.59" y="28" width="241.72" height="18" fill="#E00A1B"/>
+    <rect x="676.31" y="28" width="223.53" height="18" fill="#BA0E22"/>
+    <rect x="899.84" y="28" width="133.52" height="18" fill="#941022"/>
+    <rect x="1033.36" y="28" width="87.14" height="18" fill="#711120"/>
+    <rect x="1120.50" y="28" width="16.09" height="18" fill="#54121E"/>
+    <rect x="1136.59" y="28" width="15.81" height="18" fill="#3E141C"/>
+    <rect x="1152.40" y="28" width="15.60" height="18" fill="#2E151A"/>
     <rect x="32" y="28" width="1136" height="18" fill="url(#lSheen)"/>
   </g>
   <circle cx="39.0" cy="82.0" r="6.5" fill="#FF2A42"/>
   <text x="56.0" y="88.0" fill="#F6F3F3" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19.5" font-weight="600">Python</text>
-  <text x="288.0" y="88.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">35.6%</text>
+  <text x="288.0" y="88.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">35.4%</text>
   <circle cx="323.0" cy="82.0" r="6.5" fill="#E00A1B"/>
   <text x="340.0" y="88.0" fill="#F6F3F3" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19.5" font-weight="600">C++</text>
-  <text x="572.0" y="88.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">21.9%</text>
+  <text x="572.0" y="88.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">21.3%</text>
   <circle cx="607.0" cy="82.0" r="6.5" fill="#BA0E22"/>
   <text x="624.0" y="88.0" fill="#F6F3F3" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19.5" font-weight="600">TypeScript</text>
-  <text x="856.0" y="88.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">20.3%</text>
+  <text x="856.0" y="88.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">19.7%</text>
   <circle cx="891.0" cy="82.0" r="6.5" fill="#941022"/>
   <text x="908.0" y="88.0" fill="#F6F3F3" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19.5" font-weight="600">JavaScript</text>
-  <text x="1140.0" y="88.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">9.9%</text>
+  <text x="1140.0" y="88.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">11.8%</text>
   <circle cx="39.0" cy="122.0" r="6.5" fill="#711120"/>
   <text x="56.0" y="128.0" fill="#F6F3F3" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19.5" font-weight="600">C#</text>
-  <text x="288.0" y="128.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">7.9%</text>
+  <text x="288.0" y="128.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">7.7%</text>
   <circle cx="323.0" cy="122.0" r="6.5" fill="#54121E"/>
   <text x="340.0" y="128.0" fill="#F6F3F3" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19.5" font-weight="600">PowerShell</text>
-  <text x="572.0" y="128.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">1.5%</text>
+  <text x="572.0" y="128.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">1.4%</text>
   <circle cx="607.0" cy="122.0" r="6.5" fill="#3E141C"/>
   <text x="624.0" y="128.0" fill="#F6F3F3" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19.5" font-weight="600">CSS</text>
   <text x="856.0" y="128.0" text-anchor="end" fill="#CFC6C9" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="500">1.4%</text>
